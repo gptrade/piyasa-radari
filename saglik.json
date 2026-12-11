@@ -1,0 +1,203 @@
+{
+ "generated": "2026-12-11T22:09:47+00:00",
+ "overall": "ok",
+ "counts": {
+  "ok": 27,
+  "warn": 0,
+  "fail": 0
+ },
+ "checks": [
+  {
+   "group": "veri",
+   "label": "Sinyal akışı (15 dk)",
+   "where": "data/feed.json",
+   "status": "ok",
+   "detail": "6 dk önce · 2041 kayıt",
+   "age_h": 0.1
+  },
+  {
+   "group": "veri",
+   "label": "Piyasa şeridi",
+   "where": "data/piyasa.json",
+   "status": "ok",
+   "detail": "6 dk önce",
+   "age_h": 0.1
+  },
+  {
+   "group": "veri",
+   "label": "Makro / TCMB",
+   "where": "data/macro.json",
+   "status": "ok",
+   "detail": "7 dk önce",
+   "age_h": 0.1
+  },
+  {
+   "group": "veri",
+   "label": "Takvim",
+   "where": "data/calendar.json",
+   "status": "ok",
+   "detail": "7 dk önce",
+   "age_h": 0.1
+  },
+  {
+   "group": "veri",
+   "label": "Araştırma",
+   "where": "data/research.json",
+   "status": "ok",
+   "detail": "6 dk önce",
+   "age_h": 0.1
+  },
+  {
+   "group": "veri",
+   "label": "ABD ısı haritası",
+   "where": "data/us_map.json",
+   "status": "ok",
+   "detail": "2 sa önce · 512 hisse",
+   "age_h": 2.1
+  },
+  {
+   "group": "veri",
+   "label": "BIST temel analiz",
+   "where": "fin/_screen.json",
+   "status": "ok",
+   "detail": "33 dk önce · 570 şirket",
+   "age_h": 0.6
+  },
+  {
+   "group": "veri",
+   "label": "ABD temel analiz",
+   "where": "fin_us/_screen.json",
+   "status": "ok",
+   "detail": "10 sa önce · 494 şirket",
+   "age_h": 10.0
+  },
+  {
+   "group": "veri",
+   "label": "Piyasa Gücü",
+   "where": "guc/guc.json",
+   "status": "ok",
+   "detail": "3 sa önce · korku 17.5 · 8 bileşen",
+   "age_h": 3.1
+  },
+  {
+   "group": "veri",
+   "label": "VİOP panosu",
+   "where": "guc/viop.json",
+   "status": "ok",
+   "detail": "3 sa önce · F_XU0301226 · 2026-12-11",
+   "age_h": 3.1
+  },
+  {
+   "group": "veri",
+   "label": "TSPB kredili işlem",
+   "where": "guc/kredili.json",
+   "status": "ok",
+   "detail": "30 sa önce",
+   "age_h": 29.8
+  },
+  {
+   "group": "veri",
+   "label": "Olay Karnesi",
+   "where": "olay/summary.json",
+   "status": "ok",
+   "detail": "1 sa önce",
+   "age_h": 1.0
+  },
+  {
+   "group": "veri",
+   "label": "Yöntem Karnesi",
+   "where": "yontem/yontem.json",
+   "status": "ok",
+   "detail": "5 gün önce",
+   "age_h": 130.2
+  },
+  {
+   "group": "veri",
+   "label": "Enerji",
+   "where": "enerji/kurulu_guc.json",
+   "status": "ok",
+   "detail": "1 sa önce",
+   "age_h": 1.3
+  },
+  {
+   "group": "veri",
+   "label": "Regülasyon",
+   "where": "regulasyon/regwatch.json",
+   "status": "ok",
+   "detail": "25 sa önce",
+   "age_h": 24.9
+  },
+  {
+   "group": "kaynak",
+   "label": "Haber / duyuru kaynakları",
+   "status": "ok",
+   "detail": "42/42 aktif"
+  },
+  {
+   "group": "kaynak",
+   "label": "Telegram bildirimi",
+   "status": "ok",
+   "detail": "çalışıyor"
+  },
+  {
+   "group": "iş akışı",
+   "label": "analist",
+   "status": "ok",
+   "detail": "1 çalışma, 0 hata"
+  },
+  {
+   "group": "iş akışı",
+   "label": "enerji",
+   "status": "ok",
+   "detail": "1 çalışma, 0 hata"
+  },
+  {
+   "group": "iş akışı",
+   "label": "guc",
+   "status": "ok",
+   "detail": "3 çalışma, 0 hata"
+  },
+  {
+   "group": "iş akışı",
+   "label": "olay",
+   "status": "ok",
+   "detail": "25 çalışma, 0 hata"
+  },
+  {
+   "group": "iş akışı",
+   "label": "radar",
+   "status": "ok",
+   "detail": "98 çalışma, 0 hata"
+  },
+  {
+   "group": "iş akışı",
+   "label": "regulasyon",
+   "status": "ok",
+   "detail": "son çalışma 25 sa önce"
+  },
+  {
+   "group": "iş akışı",
+   "label": "saglik",
+   "status": "ok",
+   "detail": "1 çalışma sürüyor"
+  },
+  {
+   "group": "iş akışı",
+   "label": "temel",
+   "status": "ok",
+   "detail": "100 çalışma, 0 hata"
+  },
+  {
+   "group": "iş akışı",
+   "label": "temel-abd",
+   "status": "ok",
+   "detail": "1 çalışma, 0 hata"
+  },
+  {
+   "group": "iş akışı",
+   "label": "yontem",
+   "status": "ok",
+   "detail": "son çalışma 5 gün önce"
+  }
+ ]
+}
