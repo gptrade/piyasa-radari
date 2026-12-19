@@ -1,0 +1,58 @@
+{
+ "generated": "2026-12-19T18:05:03+00:00",
+ "events": 145214,
+ "events_90d": 32720,
+ "ids_90d": 29708,
+ "by_type_90d": {
+  "borsa_tedbir": 9722,
+  "haber": 4853,
+  "idari": 4503,
+  "geri_alim": 2764,
+  "kap_ozel": 1977,
+  "finansal": 1823,
+  "iceriden": 1348,
+  "broker_not": 1022,
+  "yatirim": 761,
+  "endeks": 726,
+  "makro": 689,
+  "kap_diger": 416,
+  "hedef_degisim": 356,
+  "is_iliskisi": 319,
+  "derecelendirme": 259,
+  "sermaye": 240,
+  "genel_kurul": 224,
+  "teknik": 200,
+  "temettu": 159,
+  "borclanma": 125,
+  "sosyal": 67,
+  "birlesme": 64,
+  "hukuki": 49,
+  "beklenti": 29,
+  "regulasyon": 25
+ },
+ "by_src_90d": {
+  "kap": 24696,
+  "feed": 6008,
+  "broker": 1261,
+  "takvim": 755
+ },
+ "syms_90d": 1334,
+ "overlap_in_batch": 1295,
+ "near_dup": 466,
+ "near_dup_rate": 0.0342,
+ "px": {
+  "symbols": 1290,
+  "rows": 665675,
+  "last": "2026-12-18",
+  "gap_ratio_1y": 0.0,
+  "worst": []
+ },
+ "returns": {
+  "rows": 139899,
+  "with_r20": 129331,
+  "jump_excluded": 1792
+ },
+ "median_lag_min": 10.9,
+ "lag_n": 1,
+ "kap_to": "2026-12-19"
+}
