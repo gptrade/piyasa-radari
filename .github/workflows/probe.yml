@@ -6,41 +6,25 @@ on:
     paths: [".github/workflows/probe.yml"]
 permissions:
   contents: write
+  actions: read
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - name: Brent / MOVE ilişkisi ve EVDS tahvil serileri
+      - name: radar zaman aşımı günlüğü
         env:
-          EVDS_API_KEY: ${{ secrets.EVDS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git fetch -q --depth 1 origin main guc fin
-          mkdir -p main guc fin
-          git archive origin/main | tar -x -C main
-          true
-          git archive origin/fin _universe.json _screen.json | tar -x -C fin
-          pip install -q -r main/requirements.txt
-          cd main && python ../probe/scripts/viop.py > ../probe/viop.txt 2>&1; cd ..; true
-          rm -rf main guc fin
-
+          gh api repos/${{ github.repository }}/actions/jobs/164216174714/logs > /tmp/log.txt || true
+          wc -l /tmp/log.txt
+          # yalnız Radarı çalıştır adımının zaman damgalı INFO/WARNING/ERROR satırları (gizli değerler GitHub'ca maskelenir)
+          grep -nE " (INFO|WARNING|ERROR) |Traceback|Error|##\[group\]Run python -m radar" /tmp/log.txt | grep -viE "token|key=|authorization" | cut -c1-260 > probe/radarlog.txt || true
+          tail -40 /tmp/log.txt | cut -c1-260 >> probe/radarlog.txt
       - name: kaydet
         if: always()
         run: |
           git config user.name "Gursah"; git config user.email "gptrade@users.noreply.github.com"
           git add -A probe; git commit -qm "probe sonuçları" || true; git push -q
-# 1795371632
-# 1795371701
-# 1795371861
-# 1795372228
-# 1795372295
-# 1795380210
-# 1795380285
-# 1795380767
-# 1795380860
-# 1795381350
-# 1795381412
-# 1795381481
+# 1798750918
