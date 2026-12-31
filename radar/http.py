@@ -21,9 +21,19 @@ _session = requests.Session()
 FAILURES: list[tuple[str, str]] = []
 
 
-def note_failure(url: str, reason: str) -> None:
+# Bu çalıştırmada bağlantı kurulamayan sunucular: aynı turda yeniden denenmez. Bir sunucu çöktüğünde (ör. 31 Aralık'ta
+# tcmb.gov.tr / evds) her istek 3 × 20 sn bekleyip turu 20 dk sınırına taşıyordu; ilk bağlantı hatasından sonra atlanır.
+DEAD: dict[str, str] = {}
+_CONN_ERRORS = (requests.ConnectionError, requests.Timeout)
+
+
+def _host(url: str) -> str:
     from urllib.parse import urlparse
-    FAILURES.append((urlparse(url).netloc or url[:60], reason))
+    return urlparse(url).netloc or url[:60]
+
+
+def note_failure(url: str, reason: str) -> None:
+    FAILURES.append((_host(url), reason))
 
 
 def get(url: str, *, headers: dict | None = None, params: dict | None = None,
@@ -39,6 +49,10 @@ def post(url: str, *, json: dict | None = None, headers: dict | None = None,
 def _request(method: str, url: str, retries: int, **kw) -> requests.Response | None:
     headers = {"User-Agent": DEFAULT_UA, "Accept-Language": "tr,en;q=0.8"}
     headers.update(kw.pop("headers", None) or {})
+    host = _host(url)
+    if host in DEAD:
+        note_failure(url, f"{DEAD[host]} (turda atlandı)")
+        return None
     for attempt in range(retries + 1):
         try:
             r = _session.request(method, url, headers=headers, **kw)
@@ -51,6 +65,15 @@ def _request(method: str, url: str, retries: int, **kw) -> requests.Response | N
             note_failure(url, f"HTTP {r.status_code}")
             return None
         except requests.RequestException as e:
+            conn = isinstance(e, _CONN_ERRORS) and not isinstance(e, requests.exceptions.ChunkedEncodingError)
+            if attempt < min(retries, 1 if conn else retries):      # bağlantı hatasında en fazla bir yeniden deneme
+                time.sleep(2 * (attempt + 1))
+                continue
+            if conn:
+                DEAD[host] = type(e).__name__
+                log.warning("%s %s -> %s; %s bu turda atlanacak", method, url[:120], e, host)
+                note_failure(url, type(e).__name__)
+                return None
             if attempt < retries:
                 time.sleep(2 * (attempt + 1))
                 continue
