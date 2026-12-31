@@ -1,0 +1,95 @@
+631:2026-12-31T20:31:57.8153741Z ##[group]Run python -m radar
+657:2026-12-31T20:31:59.5642408Z 2026-12-31 20:31:59,563 radar.kap INFO KAP: 4 bildirim
+658:2026-12-31T20:32:02.1709195Z 2026-12-31 20:32:02,170 radar.spk INFO SPK: 1 bülten
+659:2026-12-31T20:33:08.9285062Z 2026-12-31 20:33:08,928 radar.http WARNING GET https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/PPK+Kararlari -> HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: /wps
+660:2026-12-31T20:34:15.2800539Z 2026-12-31 20:34:15,279 radar.http WARNING GET https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Basin+Duyurulari -> HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: /
+661:2026-12-31T20:35:21.5636005Z 2026-12-31 20:35:21,563 radar.http WARNING GET https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Baskanin+Konusmalari -> HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with ur
+662:2026-12-31T20:36:28.0542048Z 2026-12-31 20:36:28,053 radar.http WARNING GET https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Yayinlar -> HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: /wps/wcm/
+663:2026-12-31T20:37:34.3016241Z 2026-12-31 20:37:34,301 radar.http WARNING GET https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Veriler -> HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: /wps/wcm/c
+664:2026-12-31T20:37:34.3018443Z 2026-12-31 20:37:34,301 radar.tcmb INFO TCMB: 0 duyuru
+665:2026-12-31T20:38:40.7326104Z 2026-12-31 20:38:40,731 radar.http WARNING GET https://www.turkiye.gov.tr/tuik-haber-bulteni -> HTTPSConnectionPool(host='www.turkiye.gov.tr', port=443): Max retries exceeded with url: /tuik-haber-bulteni (Caused by NewConnecti
+666:2026-12-31T20:40:01.9901656Z 2026-12-31 20:40:01,989 radar.tr INFO BDDK: 0 duyuru
+667:2026-12-31T20:40:03.1695168Z 2026-12-31 20:40:03,169 radar.tr INFO Borsa İstanbul duyuruları: 3
+668:2026-12-31T20:40:04.4407837Z 2026-12-31 20:40:04,440 radar.tr INFO SPK duyuruları: 2
+669:2026-12-31T20:40:05.1631546Z 2026-12-31 20:40:05,162 radar.tr INFO Hazine haberleri: 5
+670:2026-12-31T20:40:06.9416811Z 2026-12-31 20:40:06,941 radar.global INFO Merkez bankaları ve kurumlar: 0 kayıt
+671:2026-12-31T20:40:21.3174074Z 2026-12-31 20:40:21,317 radar.http WARNING GET https://api.gdeltproject.org/api/v2/doc/doc -> HTTP 429
+672:2026-12-31T20:40:49.4188278Z 2026-12-31 20:40:49,418 radar.http WARNING GET https://api.gdeltproject.org/api/v2/doc/doc -> HTTP 429
+673:2026-12-31T20:41:27.1926991Z 2026-12-31 20:41:27,192 radar.http WARNING GET https://api.gdeltproject.org/api/v2/doc/doc -> HTTP 429
+674:2026-12-31T20:41:27.1928931Z 2026-12-31 20:41:27,192 radar.global INFO GDELT tr_global: None → None
+675:2026-12-31T20:41:27.1950406Z 2026-12-31 20:41:27,194 radar.http WARNING GET https://api.gdeltproject.org/api/v2/doc/doc -> ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+676:2026-12-31T20:42:03.0159440Z 2026-12-31 20:42:03,015 radar.http WARNING GET https://api.gdeltproject.org/api/v2/doc/doc -> HTTP 429
+677:2026-12-31T20:42:45.0201676Z 2026-12-31 20:42:45,019 radar.http WARNING GET https://api.gdeltproject.org/api/v2/doc/doc -> HTTP 429
+678:2026-12-31T20:42:45.0204655Z 2026-12-31 20:42:45,020 radar.global INFO GDELT tr_press: None → None
+679:2026-12-31T20:42:45.0367320Z 2026-12-31 20:42:45,035 radar.http WARNING GET https://api.gdeltproject.org/api/v2/doc/doc -> ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+680:2026-12-31T20:43:11.7457608Z 2026-12-31 20:43:11,745 radar.http WARNING GET https://api.gdeltproject.org/api/v2/doc/doc -> HTTP 429
+681:2026-12-31T20:43:47.5327937Z 2026-12-31 20:43:47,532 radar.http WARNING GET https://api.gdeltproject.org/api/v2/doc/doc -> HTTP 429
+682:2026-12-31T20:43:47.5328903Z 2026-12-31 20:43:47,532 radar.global INFO GDELT oil: None → None
+683:2026-12-31T20:43:47.5329535Z 2026-12-31 20:43:47,532 radar.global INFO GDELT: 3 tema tarandı, 0 alarm
+684:2026-12-31T20:43:49.5314264Z 2026-12-31 20:43:49,530 radar.research INFO Aracı kurum notları: izleme listesinde 0, diğer BIST 3
+685:2026-12-31T20:43:50.5190095Z 2026-12-31 20:43:50,518 radar.research INFO Kurum görünümleri: 0 yeni
+686:2026-12-31T20:44:31.4050021Z 2026-12-31 20:44:31,404 radar.rss INFO SEC: 1 kayıt
+687:2026-12-31T20:44:42.5494358Z 2026-12-31 20:44:42,548 radar.rss INFO Google News: 61 haber
+688:2026-12-31T20:44:43.2453408Z 2026-12-31 20:44:43,245 radar.rss INFO Yahoo: 40 haber
+689:2026-12-31T20:44:43.6799369Z 2026-12-31 20:44:43,679 radar.marketaux INFO Marketaux: 3 haber
+690:2026-12-31T20:44:44.7341431Z 2026-12-31 20:44:44,733 radar.finnhub INFO Finnhub: 40 haber
+691:2026-12-31T20:44:44.8574158Z 2026-12-31 20:44:44,856 radar.rss INFO Basın bültenleri: 0
+692:2026-12-31T20:44:51.1203037Z 2026-12-31 20:44:51,120 radar.rss INFO TR RSS: 3 haber
+693:2026-12-31T20:44:51.2690702Z 2026-12-31 20:44:51,268 radar.http WARNING GET https://www.reddit.com/r/stocks+wallstreetbets+investing/search.rss?q=%22%24NVDA%22+OR+%22%24AAPL%22+OR+%22%24MSFT%22+OR -> HTTP 404
+694:2026-12-31T20:44:51.2692984Z 2026-12-31 20:44:51,268 radar.rss INFO Reddit: 0 gönderi
+695:2026-12-31T20:44:51.9898029Z 2026-12-31 20:44:51,989 radar.social INFO StockTwits: 6 mesaj
+696:2026-12-31T20:44:51.9902068Z 2026-12-31 20:44:51,990 radar.reports INFO Rapor kutusu: 0 rapor
+697:2026-12-31T20:44:51.9938093Z 2026-12-31 20:44:51,993 radar INFO Yeni kayıt: 113 / toplanan 169 (eski haber elendi: 0)
+700:2026-12-31T20:44:54.1992606Z 2026-12-31 20:44:54,198 yfinance ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: VAKBN.IS"}}}
+703:2026-12-31T20:44:56.1206292Z 2026-12-31 20:44:56,120 yfinance ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: TTKOM.IS"}}}
+706:2026-12-31T20:44:57.8617090Z 2026-12-31 20:44:57,861 yfinance ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: KLNMA.IS"}}}
+709:2026-12-31T20:44:59.5211550Z 2026-12-31 20:44:59,520 yfinance ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: GOZDE.IS"}}}
+712:2026-12-31T20:45:00.9673769Z 2026-12-31 20:45:00,967 yfinance ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: GLRMK.IS"}}}
+715:2026-12-31T20:45:02.8041631Z 2026-12-31 20:45:02,803 yfinance ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: THYAO.IS"}}}
+718:2026-12-31T20:45:04.4515555Z 2026-12-31 20:45:04,451 yfinance ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: GRSEL.IS"}}}
+731:2026-12-31T20:45:15.8762526Z 2026-12-31 20:45:15,875 yfinance ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: XU100.IS"}}}
+734:2026-12-31T20:45:17.5626901Z 2026-12-31 20:45:17,562 yfinance ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ^GSPC"}}}
+735:2026-12-31T20:45:17.7440947Z 2026-12-31 20:45:17,743 radar.prices INFO Fiyat: 14 sembol güncellendi
+736:2026-12-31T20:46:24.9722105Z 2026-12-31 20:46:24,971 radar.http WARNING GET https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.DK.USD.A.YTL-TP.DK.EUR.A.YTL-TP.APIFON4&startDate=26-11-2025&endDate=3 -> HTTPSConnectionPool(host='evds3.tcmb.gov.tr', port=443):
+737:2026-12-31T20:47:32.3261914Z 2026-12-31 20:47:32,325 radar.http WARNING GET https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.PKAUO.S01.E.U&startDate=26-11-2025&endDate=31-12-2026&type=json&freque -> HTTPSConnectionPool(host='evds3.tcmb.gov.tr', port=443):
+738:2026-12-31T20:47:34.2660199Z 2026-12-31 20:47:34,265 radar.bist INFO BIST bülten: 1 yeni gün, 50 gün kayıtlı
+2026-12-31T20:45:15.6555678Z /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+2026-12-31T20:45:15.6556884Z   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+2026-12-31T20:45:15.8762526Z 2026-12-31 20:45:15,875 yfinance ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: XU100.IS"}}}
+2026-12-31T20:45:17.3288304Z /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+2026-12-31T20:45:17.3290571Z   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+2026-12-31T20:45:17.5626901Z 2026-12-31 20:45:17,562 yfinance ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ^GSPC"}}}
+2026-12-31T20:45:17.7440947Z 2026-12-31 20:45:17,743 radar.prices INFO Fiyat: 14 sembol güncellendi
+2026-12-31T20:46:24.9722105Z 2026-12-31 20:46:24,971 radar.http WARNING GET https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.DK.USD.A.YTL-TP.DK.EUR.A.YTL-TP.APIFON4&startDate=26-11-2025&endDate=3 -> HTTPSConnectionPool(host='evds3.tcmb.gov.tr', port=443): Rea
+2026-12-31T20:47:32.3261914Z 2026-12-31 20:47:32,325 radar.http WARNING GET https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.PKAUO.S01.E.U&startDate=26-11-2025&endDate=31-12-2026&type=json&freque -> HTTPSConnectionPool(host='evds3.tcmb.gov.tr', port=443): Rea
+2026-12-31T20:47:34.2660199Z 2026-12-31 20:47:34,265 radar.bist INFO BIST bülten: 1 yeni gün, 50 gün kayıtlı
+2026-12-31T20:51:04.3267852Z ##[error]The operation was canceled.
+2026-12-31T20:51:04.3426369Z Post job cleanup.
+2026-12-31T20:51:04.4373387Z [command]/usr/bin/git version
+2026-12-31T20:51:04.4374098Z git version 2.56.1
+2026-12-31T20:51:04.4380286Z Temporarily overriding HOME='/home/runner/work/_temp/3edc2f0b-8ab4-4a2a-8955-73f2b4acf391' before making global git config changes
+2026-12-31T20:51:04.4381797Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-31T20:51:04.4383172Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/piyasa-radari/piyasa-radari/_raporlar
+2026-12-31T20:51:04.4424826Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-31T20:51:04.4459372Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-31T20:51:04.4737820Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-31T20:51:04.4773363Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-31T20:51:04.5076297Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-31T20:51:04.5107774Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-31T20:51:04.5649661Z Post job cleanup.
+2026-12-31T20:51:04.6701041Z [command]/usr/bin/git version
+2026-12-31T20:51:04.6754029Z git version 2.56.1
+2026-12-31T20:51:04.6800273Z Temporarily overriding HOME='/home/runner/work/_temp/05cc955e-4195-4695-b23b-93213654c4e7' before making global git config changes
+2026-12-31T20:51:04.6803605Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-31T20:51:04.6805852Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/piyasa-radari/piyasa-radari
+2026-12-31T20:51:04.6844238Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-31T20:51:04.6879919Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-31T20:51:04.7141536Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-31T20:51:04.7173588Z http.https://github.com/.extraheader
+2026-12-31T20:51:04.7182456Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-31T20:51:04.7217478Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-31T20:51:04.7503769Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-31T20:51:04.7534745Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-31T20:51:04.7939905Z Cleaning up orphan processes
+2026-12-31T20:51:04.8218211Z Terminate orphan process: pid (2845) (python)
+2026-12-31T20:51:04.8388570Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-1
