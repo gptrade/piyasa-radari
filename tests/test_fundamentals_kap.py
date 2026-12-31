@@ -330,7 +330,7 @@ def test_deep_history_listed_in_yearly_steps(fin_dir, monkeypatch):
     store._save(store.UNIVERSE, {"v": 5, "members": [{"code": "TRGYO", "title": "T", "oid": "o1", "idx": ["XU100"]}],
                                  "updated": store._now().isoformat()})
     monkeypatch.setattr(store, "_due", lambda st, k, h: k not in ("universe",))
-    for _ in range(10):
+    for _ in range(15):           # yayın anı taraması yıl sonuna denk gelirse bir adım fazla sürer
         store.run(budget=60)
     c = store._load(store.STATE, {})["companies"]["TRGYO"]
     assert c["deep"] == store.HISTORY_DEEP.isoformat() and "deep_upto" not in c
