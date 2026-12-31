@@ -17,7 +17,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api repos/${{ github.repository }}/actions/jobs/164216174714/logs > /tmp/log.txt || true
+          curl -sSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" -o /tmp/log.txt -w "%{http_code}\n" https://api.github.com/repos/${{ github.repository }}/actions/jobs/164216174714/logs > probe/radarlog_http.txt 2>&1 || true
           wc -l /tmp/log.txt
           # yalnız Radarı çalıştır adımının zaman damgalı INFO/WARNING/ERROR satırları (gizli değerler GitHub'ca maskelenir)
           grep -nE " (INFO|WARNING|ERROR) |Traceback|Error|##\[group\]Run python -m radar" /tmp/log.txt | grep -viE "token|key=|authorization" | cut -c1-260 > probe/radarlog.txt || true
@@ -27,4 +27,4 @@ jobs:
         run: |
           git config user.name "Gursah"; git config user.email "gptrade@users.noreply.github.com"
           git add -A probe; git commit -qm "probe sonuçları" || true; git push -q
-# 1798750918
+# 1798751135
